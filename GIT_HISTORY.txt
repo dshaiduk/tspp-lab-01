@@ -1,0 +1,11 @@
+*   3c1e320 (HEAD -> main, tag: v1.0.0) release: documentation 1.0.0
+|\  
+| *   60746a8 (develop) merge: release docs into develop
+| |\  
+| | * 4d7c702 (feature/release-docs) docs: add versioning and release templates
+| |/  
+| * 415d147 merge: specification into develop
+|/| 
+| * 2b82a45 (feature/specification) docs: add requirements and lifecycle plan
+|/  
+* 0611837 docs: initialize library documentation
